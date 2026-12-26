@@ -1,0 +1,13 @@
+
+Student_ID,Name,Department,Python,Java,SQL,Attendance
+101,Bindu,AI,85,90,80,95
+102,Rahul,CSE,70,75,65,80
+103,Priya,AI,95,85,90,98
+104,Arjun,CSE,60,65,70,75
+105,Sneha,AI,90,80,95,92
+106,Kiran,CSE,,70,75,85
+107,Meena,AI,88,,92,90
+108,Varun,CSE,75,80,,78
+109,Divya,AI,92,95,90,
+110,Ajay,CSE,65,70,75,82
+104,Arjun,CSE,60,65,70,75
